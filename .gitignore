@@ -1,0 +1,34 @@
+# ---- OS / editor junk ----
+Thumbs.db
+Desktop.ini
+.DS_Store
+*.swp
+*.bak
+.vscode/
+.idea/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# ---- Logs & temp ----
+*.log
+*.tmp
+temp/
+tmp/
+
+# ---- Secrets: NEVER commit these ----
+.env
+*.key
+*.pem
+token.txt
+secrets.txt
+
+# ---- Build output ----
+dist/
+build/
+out/

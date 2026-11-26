@@ -1,0 +1,12 @@
+Git practice notes
+==================
+
+Try these commands in PowerShell from the repository root:
+
+  git status
+  git add examples/hello.py
+  git commit -m "practice my first commit"
+  git log --oneline
+
+Then edit this file, and repeat: add -> commit -> push.
+Remember: pull before you start working, push when you finish.
